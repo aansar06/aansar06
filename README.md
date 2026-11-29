@@ -4,9 +4,9 @@
 
 **Computer Science student focused on full-stack development, data-driven applications, and accessible learning experiences.**
 
-I’m a developer who builds practical software with Python, JavaScript, TypeScript, React, SQL, and REST APIs. My projects range from a personalized movie recommendation system and Ethereum blockchain explorer to an interactive football-rule learning app and an expense tracker.
+I’m a developer who builds practical software with Python, JavaScript, TypeScript, React, SQL, and REST APIs. My projects include a personalized movie recommendation engine, an Ethereum blockchain explorer, an interactive football-rule learning app, and an expense tracker.
 
-I enjoy turning technical concepts into useful, understandable experiences. My work combines backend engineering, responsive frontend development, database design, API integration, testing, and machine learning concepts.
+I enjoy turning technical concepts into useful, understandable experiences. My work combines backend engineering, responsive frontend development, database design, API integration, testing, and content-based recommendation concepts.
 
 [Explore my projects](#-the-project-shelf) · [Browse all repositories](https://github.com/aansar06?tab=repositories)
 
@@ -18,16 +18,16 @@ I enjoy turning technical concepts into useful, understandable experiences. My w
 
 A quick map of projects I’ve built. Each project includes source code, setup instructions, and a project-specific README.
 
-1. [🎬 Movie Recommendation App](#-movie-recommendation-app)
+1. [🎬 Movie Recommendation Engine](#-movie-recommendation-engine)
 2. [🏈 Rule Replay](#-rule-replay)
 3. [⛓️ Blockchain Explorer](#️-blockchain-explorer)
 4. [💸 Expense Tracker](#-expense-tracker)
 
-## 🎬 Movie Recommendation App
+## 🎬 Movie Recommendation Engine
 
-**A full-stack personalized recommendation platform.** Python and FastAPI power the backend, React provides the user interface, and Supabase/PostgreSQL with pgvector supports authentication, storage, and vector search. The system uses TMDB movie data and content-based recommendation methods.
+**A full-stack personalized movie recommendation project.** Python and FastAPI power the backend, React provides the user interface, and scikit-learn TF-IDF vectors with cosine similarity rank movies based on the content of a visitor's liked titles. TMDB supplies searchable movie data and poster images.
 
-→ [Visit the repository](https://github.com/aansar06/movie-recommender)
+→ [Visit the repository](https://github.com/aansar06/movie-recommendation-engine)
 
 ## 🏈 Rule Replay
 
