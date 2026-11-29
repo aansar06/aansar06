@@ -2,9 +2,11 @@
 
 # Abrar Ansari | Builder of Curious Things
 
-**Turning ideas into useful little worlds of code.**
+**Computer Science student focused on full-stack development, data-driven applications, and accessible learning experiences.**
 
-I’m a developer who likes connecting technology with everyday curiosity—from finding your next favorite film to exploring blockchain data, learning through play, and making money easier to understand.
+I’m a developer who builds practical software with Python, JavaScript, TypeScript, React, SQL, and REST APIs. My projects range from a personalized movie recommendation system and Ethereum blockchain explorer to an interactive football-rule learning app and an expense tracker.
+
+I enjoy turning technical concepts into useful, understandable experiences. My work combines backend engineering, responsive frontend development, database design, API integration, testing, and machine learning concepts.
 
 [Explore my projects](#-the-project-shelf) · [Browse all repositories](https://github.com/aansar06?tab=repositories)
 
@@ -14,34 +16,34 @@ I’m a developer who likes connecting technology with everyday curiosity—from
 
 ## 🧭 The Project Shelf
 
-A quick map of things I’ve been building. Start with a recommendation, follow a transaction, learn a rule, or bring your budget into focus.
+A quick map of projects I’ve built. Each project includes source code, setup instructions, and a project-specific README.
 
-1. [🎬 Movie Recommendation Engine](#-movie-recommendation-engine)
-2. [⛓️ Blockchain Explorer](#️-blockchain-explorer)
-3. [🏈 Rule Replay](#-rule-replay)
+1. [🎬 Movie Recommendation App](#-movie-recommendation-app)
+2. [🏈 Rule Replay](#-rule-replay)
+3. [⛓️ Blockchain Explorer](#️-blockchain-explorer)
 4. [💸 Expense Tracker](#-expense-tracker)
 
-## 🎬 Movie Recommendation Engine
+## 🎬 Movie Recommendation App
 
-**For the eternal “what should we watch?” question.** A Python project exploring movie recommendations and helping surface a film you might enjoy.
+**A full-stack personalized recommendation platform.** Python and FastAPI power the backend, React provides the user interface, and Supabase/PostgreSQL with pgvector supports authentication, storage, and vector search. The system uses TMDB movie data and content-based recommendation methods.
 
-→ [Visit the repository](https://github.com/aansar06/movie-recommendation-engine)
-
-## ⛓️ Blockchain Explorer
-
-**A clearer window into Ethereum activity.** Look up wallet balances and transaction histories with a Node.js app featuring async polling, caching, rate-limit handling, a CLI, and an Express API.
-
-→ [Visit the repository](https://github.com/aansar06/blockchain-explorer)
+→ [Visit the repository](https://github.com/aansar06/movie-recommender)
 
 ## 🏈 Rule Replay
 
-**Learn the game by seeing the rules in action.** A kid-friendly interactive experience that explains football rules through short lessons, animations, and quick quizzes.
+**An accessible, interactive football rules learning app.** Built with React, TypeScript, Vite, React Router, SVG animations, quizzes, and browser-based progress tracking.
 
 → [Visit the repository](https://github.com/aansar06/rule-replay)
 
+## ⛓️ Blockchain Explorer
+
+**A Node.js tool for exploring Ethereum wallets.** It retrieves wallet balances and transaction histories through the Etherscan REST API and includes async polling, caching, rate-limit handling, a CLI, and an Express API.
+
+→ [Visit the repository](https://github.com/aansar06/blockchain-explorer)
+
 ## 💸 Expense Tracker
 
-**A small step toward being more intentional with money.** A Python project focused on tracking everyday expenses.
+**A Python application for organizing everyday spending.** It demonstrates data entry, expense calculations, record organization, and practical personal-finance workflows.
 
 → [Visit the repository](https://github.com/aansar06/expense_tracker)
 
